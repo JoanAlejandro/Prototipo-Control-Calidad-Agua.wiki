@@ -1,4 +1,6 @@
 # Diagrama caja negra
+![image](https://github.com/user-attachments/assets/5407c585-9be6-492e-a0cf-5e82aa85d42b)
+
 # Diagrama tecnológico
 # Diagrama de flujo general del proyecto
 # Impacto ambiental y acciones propuestas de mitigación
