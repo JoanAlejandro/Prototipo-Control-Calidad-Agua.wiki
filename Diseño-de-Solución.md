@@ -2,6 +2,8 @@
 ![image](https://github.com/user-attachments/assets/5407c585-9be6-492e-a0cf-5e82aa85d42b)
 
 # Diagrama tecnológico
+![image](https://github.com/user-attachments/assets/c028aba3-feeb-4e5d-bddd-8a33693bdeac)
+
 # Diagrama de flujo general del proyecto
 # Impacto ambiental y acciones propuestas de mitigación
 ## Positivos:
