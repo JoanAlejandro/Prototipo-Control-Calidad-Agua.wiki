@@ -20,5 +20,7 @@ Una posible solución a este problema es el prototipo desarrollado, el cual medi
 * Calibración – Ajuste de sensores para asegurar mediciones precisas.
 * MicroPython – Implementación de Python optimizada para microcontroladores como ESP32.
 # Poster
+![image](https://github.com/user-attachments/assets/1a9dcdb9-aca3-4d3f-9634-668d1ed70672)
+
 # Banner
 # Video
